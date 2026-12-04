@@ -12,7 +12,9 @@ export default function Index() {
   const [currentLang, setCurrentLang] = useState("EN");
 
   const scrollToForm = () => {
-    const el = document.getElementById("form-request");
+    const el =
+      document.getElementById("quote-form-card") ||
+      document.getElementById("form-request");
     if (el) {
       el.scrollIntoView({ behavior: "smooth" });
     }

@@ -152,14 +152,13 @@ export const BenefitsAndTestimonials: React.FC<BenefitsAndTestimonialsProps> = (
               <p className="text-slate-600 leading-relaxed mb-8">
                 We resolve your demands with agility, innovation, and human service adapted to your needs.
               </p>
-              <a
-href="https://wa.me/8801930032701"
-                target="_blank"
-                rel="noopener noreferrer"
+              <button
+                type="button"
+                onClick={onRequestQuote}
                 className="inline-flex items-center px-6 py-3.5 bg-orange-600 hover:bg-orange-700 text-white text-sm font-bold rounded-full shadow-md transition"
               >
                 <span>Request a quote</span>
-              </a>
+              </button>
             </div>
 
             <div className="order-1 lg:order-2 rounded-3xl overflow-hidden shadow-2xl border border-slate-100">

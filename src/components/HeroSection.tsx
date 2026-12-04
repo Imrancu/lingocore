@@ -83,15 +83,14 @@ LingoCore connects organizations worldwide with certified, experienced, top-tier
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
-            <a
-href="https://wa.me/8801930032701"
-              target="_blank"
-              rel="noopener noreferrer"
+            <button
+              type="button"
+              onClick={onRequestQuote}
               className="w-full sm:w-auto px-8 py-4 bg-orange-600 hover:bg-orange-500 text-white font-bold text-sm rounded-full shadow-lg shadow-orange-600/30 transition transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center space-x-2"
             >
               <MessageSquare className="w-4 h-4" />
               <span>Request a quote</span>
-            </a>
+            </button>
 
             <button
               onClick={onDirectRequest}

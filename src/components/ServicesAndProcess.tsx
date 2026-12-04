@@ -150,14 +150,13 @@ export const ServicesAndProcess: React.FC<ServicesAndProcessProps> = ({
 
           {/* Action Buttons below Specialties */}
           <div className="mt-14 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a
-href="https://wa.me/8801930032701"
-              target="_blank"
-              rel="noopener noreferrer"
+            <button
+              type="button"
+              onClick={onRequestQuote}
               className="w-full sm:w-auto px-8 py-3.5 bg-orange-600 hover:bg-orange-700 text-white font-bold text-sm rounded-full shadow-lg shadow-orange-600/20 transition text-center"
             >
               Request a quote
-            </a>
+            </button>
             <button
               onClick={onDirectRequest}
               className="w-full sm:w-auto px-8 py-3.5 bg-white hover:bg-slate-50 text-slate-800 border border-slate-200 font-bold text-sm rounded-full shadow-sm transition text-center"
